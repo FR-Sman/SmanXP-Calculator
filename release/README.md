@@ -4,6 +4,10 @@ A **100% offline** native Android scientific formula calculator, interactive 2D 
 
 > No internet permission required. All formulas, variables, preferences, and history are stored privately on your device.
 
+<p align="center">
+  <img src="docs/screenshots/app-preview.png" alt="FR-SmanXP PRO Android Scientific Calculator Preview" width="280" />
+</p>
+
 ---
 
 ## Release Downloads
