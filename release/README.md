@@ -12,8 +12,8 @@ A **100% offline** native Android scientific formula calculator, interactive 2D 
 
 ## Release Downloads
 
-- **Android APK (Offline Install):** [Download `SmanXP-Pro-v4.1.0.apk`](https://github.com/FR-Sman/SmanXP-Calculator/releases/latest/download/SmanXP-Pro-v4.1.0.apk)
-- **Source Code Archive (ZIP):** [Download `SmanXP-Pro-v4.1.0-source.zip`](https://github.com/FR-Sman/SmanXP-Calculator/releases/latest/download/SmanXP-Pro-v4.1.0-source.zip)
+- **Android APK (Offline Install):** [Download `SmanXP-Pro-v4.1.0.apk`](https://github.com/FR-Sman/SmanXP-Calculator/raw/main/release/SmanXP-Pro-v4.1.0.apk)
+- **Source Code Archive (ZIP):** [Download `SmanXP-Pro-v4.1.0-source.zip`](https://github.com/FR-Sman/SmanXP-Calculator/raw/main/release/SmanXP-Pro-v4.1.0-source.zip)
 - **Documentation:** [View `README.md`](https://github.com/FR-Sman/SmanXP-Calculator/blob/main/README.md)
 
 | File | Description |
