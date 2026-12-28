@@ -1,0 +1,6 @@
+{
+  "name": "FR-SmanXP PRO",
+  "description": "Fully offline scientific formula calculator, interactive 2D grapher, equation solver, and math toolkit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
