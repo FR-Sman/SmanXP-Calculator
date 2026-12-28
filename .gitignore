@@ -1,8 +1,27 @@
-node_modules/
+# Build & IDE caches
+.gradle/
+.kotlin/
+.build-outputs/
 build/
+app/build/
+.idea/
+*.iml
+local.properties
+
+# Keystores & local secrets
+debug.keystore
+debug.keystore.base64
+*.jks
+*.keystore
+.env*
+!.env.example
+
+# Chat upload attachments (already copied to docs/screenshots/)
+public/assets/aistudio/
+
+# Legacy web artifacts
+node_modules/
 dist/
 coverage/
 .DS_Store
 *.log
-.env*
-!.env.example
